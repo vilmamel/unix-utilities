@@ -1,0 +1,13 @@
+# Compiled programs
+my-cat
+my-grep
+my-zip
+my-unzip
+
+# Generated test files
+*.z
+*.bin
+*.txt
+
+# macOS
+.DS_Store
